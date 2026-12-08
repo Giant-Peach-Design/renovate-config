@@ -1,11 +1,11 @@
-  {
-    "packageRules": [
-      {
-        "matchPackagePatterns": [
-          "^wpackagist-"
-        ],
-        "separateMinorPatch": false,
-        "rangeStrategy": "bump"
-      }
-    ]
-  }
+{
+  "packageRules": [
+    {
+      "matchPackageNames": [
+        "/^wpackagist-/"
+      ],
+      "separateMinorPatch": false,
+      "rangeStrategy": "bump"
+    }
+  ]
+}

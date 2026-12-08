@@ -21,9 +21,9 @@
   ],
   "packageRules": [
     {
-      "matchPackagePatterns": [
-        "^wpackagist-plugin/",
-        "^wpackagist-theme/"
+      "matchPackageNames": [
+        "/^wpackagist-plugin\\//",
+        "/^wpackagist-theme\\//"
       ],
       "groupName": "WordPress plugins & themes"
     },
@@ -48,13 +48,11 @@
         "laravel-vite-plugin",
         "@tailwindcss/vite",
         "@vitejs/plugin-react",
-        "@vitejs/plugin-vue"
-      ],
-      "matchPackagePatterns": [
-        "^@vitejs/",
-        "vite-plugin-",
-        "/vite-plugin$",
-        "/vite$"
+        "@vitejs/plugin-vue",
+        "/^@vitejs\\//",
+        "/vite-plugin-/",
+        "/\\/vite-plugin$/",
+        "/\\/vite$/"
       ],
       "groupName": "Vite ecosystem"
     },
