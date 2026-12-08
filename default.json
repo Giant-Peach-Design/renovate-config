@@ -30,7 +30,7 @@
     {
       "matchPackageNames": [
         "wpengine/advanced-custom-fields-pro",
-        "gravityforms/gravityforms"
+        "gravity/gravityforms"
       ],
       "groupName": "Commercial WP plugins"
     },
